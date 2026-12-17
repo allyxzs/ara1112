@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {"date": "2026-12-08", "minutes": 25, "energy": 6, "symptoms": ""},
+    {"date": "2026-12-09", "minutes": 40, "energy": 7, "symptoms": ""},
+    {"date": "2026-12-10", "minutes": 15, "energy": 5, "symptoms": "stiff knee in the morning (my note)"},
+    {"date": "2026-12-11", "minutes": 55, "energy": 8, "symptoms": ""},
+    {"date": "2026-12-12", "minutes": 30, "energy": 6, "symptoms": ""},
+    {"date": "2026-12-13", "minutes": 70, "energy": 9, "symptoms": ""},
+    {"date": "2026-12-14", "minutes": 20, "energy": 5, "symptoms": "tired legs after the walk (my note)"},
+    {"date": "2026-12-15", "minutes": 45, "energy": 7, "symptoms": ""},
+    {"date": "2026-12-16", "minutes": 60, "energy": 8, "symptoms": ""},
+    {"date": "2026-12-17", "minutes": 50, "energy": 8, "symptoms": ""}
+  ]
+}
